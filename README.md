@@ -1,23 +1,30 @@
-# Python Backend API
+# Python Backend API (Flask)
 
-This project is a simple backend REST API built using Python and Flask.
-It demonstrates core backend development concepts and REST API fundamentals.
+This is a simple backend REST API built using Python and Flask.
 
 ## Technologies Used
 - Python
 - Flask
-- MySQL (database design reference)
+- REST API
 
-## Features
-- Create and retrieve users
-- REST API structure
-- Clean backend code organization
+## API Endpoints
+
+GET /
+Response:
+Backend is running successfully
+
+GET /health
+Response:
+API is healthy
+
+GET /users
+Response:
+Returns list of users
 
 ## How to Run
-1. Install dependencies:
-   pip install -r requirements.txt
-2. Run the application:
-   python app.py
+pip install -r requirements.txt
+python app.py
 
-This project was built to strengthen backend development skills.
-
+## Author
+Pavithra Suresh
+Backend Developer (Python)
